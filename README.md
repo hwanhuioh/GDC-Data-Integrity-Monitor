@@ -1,6 +1,7 @@
 ### 🛡️ GDC Data Integrity Monitoring System (Prototype)
 
 **1. 시스템 개요 (System Overview)**
+
 본 시스템은 GDC의 운영 효율성을 극대화하기 위해 설계된 실시간 데이터 무결성 검증 엔진입니다. 단순한 로그 확인을 넘어, 시스템 간 인터페이스 과정에서 발생하는 논리적 오류를 사전에 차단하고 실시간 대응 체계를 구축하는 데 목적이 있습니다.
 
 **2. 핵심 아키텍처 (Key Architecture)**
