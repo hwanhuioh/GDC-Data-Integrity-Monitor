@@ -1,3 +1,5 @@
+<img width="470" height="366" alt="대시보드 구동 화면" src="https://github.com/user-attachments/assets/779f345d-7fdc-4478-90c7-ee278e271a3c" />
+
 ### 🛡️ GDC Data Integrity Monitoring System (Prototype)
 
 **1. 시스템 개요 (System Overview)**
